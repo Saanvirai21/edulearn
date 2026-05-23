@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academic Scheduler — Login</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+ 
+<div class="auth-wrapper">
+  <div class="auth-deco">
+    <div class="deco-circle c1"></div>
+    <div class="deco-circle c2"></div>
+    <div class="deco-blob"></div>
+    <div class="auth-brand">
+      <span class="brand-icon">📚</span>
+      <h1 class="brand-name">Academic<br><em>Scheduler</em></h1>
+      <p class="brand-tagline">Organise smarter. Learn better.</p>
+    </div>
+  </div>
+ 
+  <div class="auth-card">
+    <div class="auth-card-inner">
+      <h2 class="auth-title">Welcome back</h2>
+      <p class="auth-sub">Sign in to continue to your dashboard</p>
+ 
+      <div id="loginError" class="error-banner" style="display:none;"></div>
+ 
+      <div class="field-group">
+        <label for="email">Email address</label>
+        <input type="email" id="email" placeholder="Enter your Email" autocomplete="email">
+      </div>
+ 
+      <div class="field-group">
+        <label for="password">Password</label>
+        <div class="pw-wrap">
+          <input type="password" id="password" placeholder="Enter your password" autocomplete="current-password">
+          <button type="button" class="pw-toggle" onclick="togglePw('password', this)" tabindex="-1">👁</button>
+        </div>
+      </div>
+ 
+      <button class="btn-primary full-width" onclick="login()">Sign in →</button>
+ 
+      <p class="auth-hint"></p>
+ 
+      <div class="role-hint">
+       
+      </div>
+    </div>
+  </div>
+</div>
+ 
+<script src="js/app.js"></script>
+</body>
+</html>
+ 
